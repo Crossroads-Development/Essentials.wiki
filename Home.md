@@ -11,4 +11,4 @@ If if does not already exist, create a folder in your mod project workspace call
 These files can be attached to your mod by adding `implementation(fg.deobf("com.technomancer.essentials:essentials-$essentials_version:dev"))` to your `build.gradle` dependencies section; from that point on, they will be available for mod development as normal. 
 
 
-When using the Essentials API, only depend on classes in the api package `com.Da_Technomancer.essentials.api`. These files are intended to be the publicly facing api, and are more stable than other files in the mod. If what you are developing requires classes outside this package, reach out to the mod author to discuss expanding the api. 
+When using the Essentials API, only depend on classes in the api package `com.Da_Technomancer.essentials.api`. These files are intended to be the publicly facing api, and are more stable than other files in the mod. If what you are developing requires classes outside this package, reach out to the mod author to discuss expanding the API. 
